@@ -44,7 +44,7 @@ public class MainTest {
         st3.addCourse(qaAutomationCourse);
         st4.addCourse(qaBasicModuleCourse);
 
-        // 💳 8. Оплачиваем курс QA Automation Module для st3
+        // 8. Оплачиваем курс QA Automation Module для st3
         for (Student.CourseCanAttend c : st3.getStudentCourses()) {
             if (c.getCourse().getCourseName().equals("QA Automation Module")) {
                 c.setPaid(true);
